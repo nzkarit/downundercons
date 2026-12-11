@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Downunder Cons
-last_modified_at: 2026-11-24 23:10:00 +1300
+last_modified_at: 2026-12-11 18:30:00 +1300
 ---
 
 These are a list of hacker/infosec cons and meetups in the NZ and Aussie Area.
@@ -62,14 +62,20 @@ These are a list of hacker/infosec cons and meetups in the NZ and Aussie Area.
 | [BSides Ballarat](https://www.federation.edu.au/research/our-research/research-teams/internet-commerce-security-laboratory/bsides-ballarat-conference/) | 27 - 28 February | Ballarat, AU | TBC | TBC | Now | TBD |
 | [NZ Cyber Security Summit](https://brightstar.co.nz/events/cybersecurity/) | 22 - 23 March | Wellington, NZ | TBC | TBC | Now | TBD |
 | [CrikeyCon](https://crikeycon.com/) | 17 April | Brisbane, AU | Now | 11 January 2027 | TBC | TBD |
+| [BrisSEC](https://aisasecuritydays.com.au/) | 29 April | Brisbane, AU | TBC | TBC | TBC | TBD |
 | [AUSCERT](https://conference.auscert.org.au/) | 18 - 21 May | Gold Coast, AU | 16 November 2026 | 26 January 2027 | TBC | TBD |
 | [Cyber Connect](https://www.cyberconnect.org.au/) | 2 - 3 June | Canberra, AU | TBC | TBC | TBC | TBD |
+| [Sydney Sec](https://aisasecuritydays.com.au/) | 2 July | Sydney, AU | TBC | TBC | TBC | TBD |
 | [BSides Brisbane](https://bsidesbrisbane.com/) | 10 July | Brisbane, AU | TBC | TBC | Now | TBD |
+| [Realms of Cyber](https://www.realmsofcyber.com/) | 26 August | Brisbane, AU | TBC | TBC | TBC | TBD |
+| [AdelaideSEC](https://aisasecuritydays.com.au/) | 27 August | Adelaide, AU | TBC | TBC | TBC | TBD |
 | [Security Edge](https://adapt.com.au/events/security-edge/) | 14 September | Sydney, AU | TBC | TBC | TBC | TBD |
 | [Unprompted.au](https://www.unprompted.au/) | 17 - 18 September | Sydney, AU | TBC | TBC | TBC | TBD |
 | [BSides Canberra](https://www.bsidesau.com.au/) | 23 - 25 September | Canberra, AU | 1 April | 30 June | 1 February | TBD |
 | [AISA Australian Cyber Conference](https://www.cyberconference.com.au/) | 18 - 20 October | Melbourne, AU | TBC | TBC | TBC | TBD |
 | [CHCon](https://chcon.nz/) | 17 - 19 November | Christchurch, NZ | TBC | TBC | TBC | TBD |
+| [CISO NZ](https://ciso-nz.coriniumintelligence.com/) | 23 - 24 November | Auckland, NZ | TBC | TBC | TBC | TBD |
+| [PerthSec](https://aisasecuritydays.com.au/perthsec) | 24 November | Perth, AU | TBC | TBC | TBC | TBD |
 
 ## Meetups
 
