@@ -63,6 +63,7 @@ These are a list of hacker/infosec cons and meetups in the NZ and Aussie Area.
 | [NZ Cyber Security Summit](https://brightstar.co.nz/events/cybersecurity/) | 22 - 23 March | Wellington, NZ | TBC | TBC | Now | TBD |
 | [CrikeyCon](https://crikeycon.com/) | 17 April | Brisbane, AU | Now | 11 January 2027 | TBC | TBD |
 | [BrisSEC](https://aisasecuritydays.com.au/) | 29 April | Brisbane, AU | TBC | TBC | TBC | TBD |
+| [Sunshine Coast Cybersecurity Conference](https://sunconqld.com/) | 8 May | Sunshine Coast, AU | Now | TBC | TBC | TBD |
 | [AUSCERT](https://conference.auscert.org.au/) | 18 - 21 May | Gold Coast, AU | 16 November 2026 | 26 January 2027 | TBC | TBD |
 | [Cyber Connect](https://www.cyberconnect.org.au/) | 2 - 3 June | Canberra, AU | TBC | TBC | TBC | TBD |
 | [Sydney Sec](https://aisasecuritydays.com.au/) | 2 July | Sydney, AU | TBC | TBC | TBC | TBD |
